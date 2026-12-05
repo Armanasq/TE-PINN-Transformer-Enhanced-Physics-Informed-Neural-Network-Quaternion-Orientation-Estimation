@@ -16,19 +16,28 @@ In particular, there is no verified runtime benchmark or calibration evaluation 
 
 For related released research code, see the [6DoF IMU attitude estimation study](https://github.com/Armanasq/End-to-End-Deep-Learning-Framework-for-Real-Time-Inertial-Attitude-Estimation-using-6DoF-IMU). That repository accompanies a separate publication; it is not a TE-PINN implementation.
 
+
+No software licence is specified in this repository. The preprint is subject to its own publication terms.
+
+## Author and maintainer
+
+**Arman Asgharpoor Golroudbari**
+
+[ORCID](https://orcid.org/0000-0001-6271-4533) · [Google Scholar](https://scholar.google.com/citations?user=IlAgF9UAAAAJ) · [Academic website](https://armanasq.github.io/) · [GitHub](https://github.com/Armanasq) · [Academic email](mailto:A.Asgharpoor@ut.ac.ir)
+
 ## Citation
+
+For the research contribution, cite the arXiv preprint. This citation does not imply journal acceptance. Citation metadata is provided in [CITATION.cff](CITATION.cff).
 
 ```bibtex
 @misc{asgharpoor2024tepinn,
   author = {Asgharpoor Golroudbari, Arman},
-  title = {TE-PINN: Quaternion-Based Orientation Estimation using
-           Transformer-Enhanced Physics-Informed Neural Networks},
+  title = {{TE-PINN: Quaternion-Based Orientation Estimation using Transformer-Enhanced Physics-Informed Neural Networks}},
   year = {2024},
   eprint = {2409.16214},
   archivePrefix = {arXiv},
   primaryClass = {cs.RO},
-  doi = {10.48550/arXiv.2409.16214}
+  doi = {10.48550/arXiv.2409.16214},
+  url = {https://arxiv.org/abs/2409.16214}
 }
 ```
-
-No software licence is specified in this repository. The preprint is subject to its own publication terms.

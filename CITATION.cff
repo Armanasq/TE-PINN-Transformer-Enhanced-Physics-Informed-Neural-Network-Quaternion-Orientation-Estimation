@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use the research described here, please cite the preprint."
+title: "TE-PINN preprint companion"
+authors:
+  - family-names: "Asgharpoor Golroudbari"
+    given-names: "Arman"
+    orcid: "https://orcid.org/0000-0001-6271-4533"
+repository-code: "https://github.com/Armanasq/TE-PINN-Transformer-Enhanced-Physics-Informed-Neural-Network-Quaternion-Orientation-Estimation"
+url: "https://github.com/Armanasq/TE-PINN-Transformer-Enhanced-Physics-Informed-Neural-Network-Quaternion-Orientation-Estimation"
+preferred-citation:
+  type: generic
+  title: "TE-PINN: Quaternion-Based Orientation Estimation using Transformer-Enhanced Physics-Informed Neural Networks"
+  authors:
+    - family-names: "Asgharpoor Golroudbari"
+      given-names: "Arman"
+      orcid: "https://orcid.org/0000-0001-6271-4533"
+  year: 2024
+  doi: "10.48550/arXiv.2409.16214"
+  url: "https://arxiv.org/abs/2409.16214"
